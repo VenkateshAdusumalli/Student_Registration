@@ -1,0 +1,54 @@
+:root {
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont,
+    'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #0f172a;
+  background-color: #e2e8f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    linear-gradient(160deg, rgba(15, 23, 42, 0.78) 0%, rgba(30, 41, 59, 0.55) 40%, rgba(148, 163, 184, 0.4) 100%),
+    url('/university.jpg') center/cover no-repeat fixed;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  padding: 48px 24px;
+}
+
+#root {
+  width: min(1180px, 100%);
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  color: #1d4ed8;
+}
+
+button {
+  font-family: inherit;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 24px 16px;
+  }
+}
